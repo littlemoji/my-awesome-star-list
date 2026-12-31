@@ -266,6 +266,7 @@
 - [v2ray](#v2ray)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [vim](#vim)
 - [visual-studio-code](#visual-studio-code)
 - [visualization](#visualization)
@@ -461,7 +462,7 @@
 
 ## android 
 
-- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili desktop client built with GPUI and NSH
+- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili client built with GPUI and NSH
 - [makecindy/cindy](https://github.com/makecindy/cindy) - Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 - [PerryTS/perry](https://github.com/PerryTS/perry) - A native TypeScript/JavaScript compiler written in Rust. Compiles TypeScript/JavaScript directly to executables using SWC and LLVM.
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
@@ -2107,7 +2108,7 @@
 
 ## macos 
 
-- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili desktop client built with GPUI and NSH
+- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili client built with GPUI and NSH
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [makecindy/cindy](https://github.com/makecindy/cindy) - Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 - [fzlzjerry/ohmyhf](https://github.com/fzlzjerry/ohmyhf) - Unofficial cross-platform desktop client for the Hugging Face Hub
@@ -3224,7 +3225,7 @@
 
 ## rust 
 
-- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili desktop client built with GPUI and NSH
+- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili client built with GPUI and NSH
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [pocket-nexus/pocketjs](https://github.com/pocket-nexus/pocketjs) - Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by default and an open Adapter SDK for bringing modern JavaScript frameworks to devices of all shapes, 
 - [swc-project/swc](https://github.com/swc-project/swc) - Rust-based platform for the Web
@@ -3657,6 +3658,10 @@
 - [WebAV-Tech/WebAV](https://github.com/WebAV-Tech/WebAV) - A web-based Video Editing SDK built on WebCodecs. 基于 WebCodecs 构建的网页视频编辑 SDK。
 - [charmbracelet/vhs](https://github.com/charmbracelet/vhs) - Your CLI home video recorder 📼
 - [wxbool/video-srt-windows](https://github.com/wxbool/video-srt-windows) - 这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。
+
+## video-generation 
+
+- [waooAI/waoowaoo](https://github.com/waooAI/waoowaoo) - 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.
 
 ## vim 
 
