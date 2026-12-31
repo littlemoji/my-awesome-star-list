@@ -837,7 +837,7 @@
 
 ## Rust 
 
-- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili desktop client built with GPUI and NSH
+- [mengdehong/GiliGili](https://github.com/mengdehong/GiliGili) - GiliGili: A third-party Bilibili client built with GPUI and NSH
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [xai-org/grok-build](https://github.com/xai-org/grok-build) - SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
