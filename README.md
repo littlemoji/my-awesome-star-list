@@ -222,6 +222,7 @@
 - [keeweb/keeweb](https://github.com/keeweb/keeweb) - Free cross-platform password manager compatible with KeePass
 - [ctf-wiki/ctf-challenges](https://github.com/ctf-wiki/ctf-challenges) - 
 - [wx-chevalier/Solutions-Notes](https://github.com/wx-chevalier/Solutions-Notes) - :books: 服务端开发实践与工程架构，服务端基础篇 | 微服务与云原生篇 | Spring 篇 | Node.js 篇 | DevOps 篇 | 信息安全与渗透测试篇
+- [FeeiCN/security-engineering](https://github.com/FeeiCN/security-engineering) - 网络安全空间安全
 
 ## Inno Setup 
 
@@ -477,7 +478,6 @@
 - [6174/comflowy](https://github.com/6174/comflowy) - Unleash endless possibilities with ComfyUI and Stable Diffusion, committed to crafting refined AI-Gen tools and cultivating a vibrant community for both developers and users.
 - [lvwzhen/law-cn-ai](https://github.com/lvwzhen/law-cn-ai) - ⚖️ AI 法律助手
 - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) - 🗂 The essential checklist for modern web development, for humans and AI agents
-- [FeeiCN/security-engineering](https://github.com/FeeiCN/security-engineering) - 网络安全空间安全
 
 ## Makefile 
 
